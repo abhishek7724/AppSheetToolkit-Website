@@ -1,6 +1,6 @@
-# AppSheet Toolkit Website
+# Krivyo AppSheet Toolkit Website
 
-Official public website for AppSheet Toolkit.
+Official public website for Krivyo AppSheet Toolkit.
 
 ## Live site
 
@@ -13,7 +13,7 @@ https://toolkit.krivyo.com/
 - Chrome and Edge install links
 - Feature, use-case, and workflow sections covering Snapshot Comparison, App Intelligence, App Health, and Technical Documentation
 - Real product screenshot from the AppSheet editor
-- v2.0.0 Chrome release highlight, roadmap, and FAQ
+- Release highlights, roadmap, and FAQ
 - Privacy Policy
 - Support and feedback form
 - Custom 404 page
